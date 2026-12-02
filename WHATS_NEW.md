@@ -1,6 +1,21 @@
 # What's new in LGA Media Tools
 
-## v1.003 (2026-11-08)
+## v1.01 (2026-12-02)
+
+- **New:** Transcode: `Trim Clip...` también funciona con videos MP4, MOV y MXF, y el audio y el timecode acompañan el recorte.
+- **New:** Transcode tiene el destino `Same folder/Version up`: convierte a la misma carpeta subiendo la versión del nombre (por ejemplo de `_v001` a `_v002`) en la carpeta y en cada cuadro, ideal para pasar un EXR a otro codec sin pisar el original.
+- **New:** Media Tools se cierra apretando `Esc` dos veces: con el primero aparece un aviso, y si no apretás el segundo enseguida, no pasa nada.
+- **Improved:** Netflix Pull crea la carpeta `Comp` con mayúscula, igual que el resto de las herramientas del estudio; si el plano ya tiene una `comp`, sigue usando esa.
+- **Improved:** El DMG viene firmado y verificado por Apple: la app se abre sin pasar por la Terminal. La primera vez que abras esta versión, macOS puede volver a pedirte los permisos que ya le habías dado (por ejemplo, acceso a carpetas o discos). (macOS only)
+- **Fixed:** Los videos con velocidad de cuadros variable, como los de celular, se convierten a MXF en sincronía con su audio, y a PNG y DPX salen con un archivo por cuadro, sin repetir ni saltear.
+- **Fixed:** Los videos recortados en el teléfono ya no fallan al convertirlos.
+- **Fixed:** Convertir a MXF OP-Atom un video que tiene audio ya no falla.
+- **Fixed:** Al convertir un video a MOV, MP4 o MXF, la salida conserva el audio también en los formatos que antes salían mudos.
+- **Fixed:** Media Tools muestra su icono en Aplicaciones, el Finder y Cmd+Tab, en vez del icono genérico. (macOS only)
+- **Fixed:** El Transcode lee los X-OCN de la Sony VENICE 2, que antes no abrían, con el mismo encuadre, exposición y color que DaVinci Resolve.
+- **Fixed:** El primer tooltip después de abrir Media Tools ya no aparece encima del puntero tapando el botón: sale debajo, igual que los siguientes. (macOS only)
+
+## v1.003
 
 - **Improved:** En Rename, al pasar el mouse por un `Mismatch folder/seq`, los botones `Fix Files` y `Fix folder` ya no tapan todo el estado: si agrandás la columna `Status` se lee entero. Cuando el estado no entra termina en `…`, y lo que se achica primero es `Pending`, no el mismatch.
 - **Improved:** En Rename, lo que no cambia ya no repite el nombre entero: `Renamed` dice `Same as original` y la carpeta que se llama igual que su secuencia dice `Same as sequence`, así los nombres largos se leen completos; las columnas `Folder Original` y `Folder Renamed` aparecen solo mientras hay alguna secuencia para arreglar con `Fix Files` o `Fix folder`.
