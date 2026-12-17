@@ -1,6 +1,16 @@
 # What's new in LGA Media Tools
 
-## v1.01 (2026-12-02)
+## v1.02 (2026-12-17)
+
+- **New:** Netflix Pull le crea el shot a un SeqRef que llega suelto en `Attached_Files` (por ejemplo `VLLF_011_000_SeqRef.mov`): lo mueve a su `_input` y le arma la carpeta `Comp`, en vez de dejarlo sin destino.
+- **New:** Output Resolution tiene `Fit Mode`: con `Fill and crop` la salida queda al tamaño exacto del preset y se recorta lo que sobra desde el centro, y con `Fit inside` la imagen entra entera con barras negras.
+- **Improved:** `Create comp folder structure` de Netflix Pull viene tildado de entrada; si lo destildás, se acuerda.
+- **Improved:** `Show in Explorer` abre la carpeta con el explorador que tengas por defecto en el sistema, en vez de abrir siempre el Explorador de Windows.
+- **Improved:** Transcode reconoce si un EXR está en ACEScg o en ACES 2065-1 leyendo su cabecera y elige el Input solo; si mezclás plates y prerenders, cada uno usa el suyo.
+- **Fixed:** Un EXR renderizado en Nuke y convertido a otra compresión (por ejemplo de PIZ a DWAA) ya no sigue mostrando la compresión vieja en Nuke Studio.
+- **Fixed:** Los MXF exportados desde Nuke en rango completo ya no salen oscuros y contrastados al pasarlos a MP4, MOV o MXF.
+
+## v1.01
 
 - **New:** Transcode: `Trim Clip...` también funciona con videos MP4, MOV y MXF, y el audio y el timecode acompañan el recorte.
 - **New:** Transcode tiene el destino `Same folder/Version up`: convierte a la misma carpeta subiendo la versión del nombre (por ejemplo de `_v001` a `_v002`) en la carpeta y en cada cuadro, ideal para pasar un EXR a otro codec sin pisar el original.
